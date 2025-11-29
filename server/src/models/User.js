@@ -37,7 +37,9 @@ const userSchema = new mongoose.Schema({
         {
             title: String,
             company: String,
-            duration: String,
+            location: String,
+            startDate: String,
+            endDate: String,
             description: String,
         }
     ],
@@ -45,7 +47,8 @@ const userSchema = new mongoose.Schema({
         {
             degree: String,
             school: String,
-            year: String,
+            startYear: String,
+            endYear: String,
         }
     ],
     projects: [
@@ -53,6 +56,7 @@ const userSchema = new mongoose.Schema({
             name: String,
             description: String,
             tech: [String],
+            link: String,
         }
     ],
 
