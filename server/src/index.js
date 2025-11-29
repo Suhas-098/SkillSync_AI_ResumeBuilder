@@ -4,6 +4,7 @@ import cors from "cors";
 import mongoose from "mongoose";
 import router from "./routes/authRoutes.js";
 import profileRoutes from "./routes/profileRoutes.js";
+import resumeRoutes from "./routes/resumeRoutes.js";
 
 dotenv.config();
 const app = express();
@@ -13,6 +14,7 @@ app.use(cors());
 app.use(express.json());
 app.use("/api/auth", router);
 app.use("/api/profile", profileRoutes);
+app.use("/api/resume", resumeRoutes);
 
 
 //Test Route
