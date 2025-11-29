@@ -5,6 +5,7 @@ import mongoose from "mongoose";
 import router from "./routes/authRoutes.js";
 import profileRoutes from "./routes/profileRoutes.js";
 import resumeRoutes from "./routes/resumeRoutes.js";
+import aiResumeRoutes from "./routes/aiResumeRoutes.js";
 
 dotenv.config();
 const app = express();
@@ -15,6 +16,7 @@ app.use(express.json());
 app.use("/api/auth", router);
 app.use("/api/profile", profileRoutes);
 app.use("/api/resume", resumeRoutes);
+app.use("/api/ai", aiResumeRoutes);
 
 
 //Test Route
