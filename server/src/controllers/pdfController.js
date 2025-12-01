@@ -1,5 +1,5 @@
 import { PDFDocument, StandardFonts } from "pdf-lib";
-import User from "../models/User";
+import User from "../models/User.js";
 
 export const generatePDF = async (req, res) => {
     try {
