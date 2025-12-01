@@ -6,6 +6,7 @@ import router from "./routes/authRoutes.js";
 import profileRoutes from "./routes/profileRoutes.js";
 import resumeRoutes from "./routes/resumeRoutes.js";
 import aiResumeRoutes from "./routes/aiResumeRoutes.js";
+import pdfRoutes from "./routes/pdfRoutes.js";
 
 dotenv.config();
 const app = express();
@@ -17,6 +18,7 @@ app.use("/api/auth", router);
 app.use("/api/profile", profileRoutes);
 app.use("/api/resume", resumeRoutes);
 app.use("/api/ai", aiResumeRoutes);
+app.use("/api/pdf", pdfRoutes);
 
 
 //Test Route
