@@ -1,8 +1,8 @@
-import OpenAI from "openai";
+import Openai from "openai";
 import dotenv from "dotenv";
 dotenv.config();
 
-const openai = new OpenAI({
+const openai = new Openai({
     apiKey: process.env.OPENAI_API_KEY,
 });
 
